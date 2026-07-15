@@ -3,7 +3,7 @@ python3 -m venv venv
 source venv/bin/activate
 
 2. Установить библиотеки
-pip install django djangorestframework drf-yasg psycopg2-binary python-dotenv
+pip install django djangorestframework drf-yasg psycopg2-binary django-dotenv
 
 3. Создать `.env` файл (см. `.env.example`)
 
